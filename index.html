@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Time Machine</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-scene="0">
+    <div class="bg-photo" id="bgPhoto"></div>
+
+    <main id="scenes">
+      <div class="top-controls">
+        <p class="site-title">A walk through time</p>
+        <button id="musicBtn" type="button">Play Music</button>
+      </div>
+
+      <audio id="bgMusic" src="assets/music.mp3" loop></audio>
+
+      <section class="scene active" data-index="0">
+        <p class="stage-tag"> Your Childhood Bedroom</p>
+        <h1>You're eighteen again</h1>
+        <p>You wake up, to find yourself in your childhood bedroom. <br>
+        Confused, you start to look around..only to realize you were eighteen again.</p>
+        <div class="btn-row">
+          <button class="reveal" type="button" data-msg="As you look around, a wave of nostalgia hits you. Everything was exactly as you remember, just as it was.">
+            Nostalgic
+          </button>
+          <button class="reveal" type="button" data-msg="You panic, blinking over and over again as you get back into bed, hoping it's nothing but a dream.">
+           Nervous 
+          </button>
+        </div>
+        <p class="note" id="note0">The familiar objects, your unfinished assignment left behind on the table, your bag packed for school next morning.. 
+            and, for just a minute, you were seventeen again. You look around to realize how much has changed over the years.</p>
+        <button class="sleep" type="button" data-next="1">FALL BACK INTO SLEEP</button>
+      </section>
+
+
+
+      <section class="scene" data-index="1">
+        <p class="stage-tag"> Your University</p>
+        <h1>You're in class?</h1>
+        <p>You find yourself in the middle of a class, twenty one and at university. You had accidently dozed off, until your friend woke you up and you're here. </p>
+        <div class="btn-row">
+          <button class="reveal" type="button" data-msg="You look around again, to find familiar faces, your handwritten notes in front of you and a lecture you loved listeing to.">
+            Familiar faces 
+          </button>
+          <button class="reveal" type="button" data-msg="You leave your lecture, running into a busy hallway, and spaces you recognise. You rush to find a quiet spot.">
+            Leave immediately
+          </button>
+        </div>
+        <p class="note" id="note1">You begin to recognize a pattern. You were skipping through time. If you were to sleep again, where would you reach?</p>
+        <button class="sleep" type="button" data-next="2">FIND OUT MORE?</button>
+      </section>
+
+
+
+      <section class="scene" data-index="2">
+        <p class="stage-tag">The Perfect Trip</p>
+        <h1>Your Dream Trip</h1>
+        <p>Somewhere you once dreamt of visiting, the summer air and your favourite cafe, and your friends asking you to hurry so you don't miss the sunset.
+            The last few days, had made you realize what life once felt like and you slow down to think, take in the time</p>
+        <div class="btn-row">
+          <button class="reveal" type="button" data-msg="Walking around the city, Laughing at dinner with friends, and that something you were so nervous about, you can't even remember anymore.">
+            Explore more
+          </button>
+          <button class="reveal" type="button" data-msg="It was the ordinary days that felt the most nostalgic. The night sky, twenty four, and in an unknown city with your friends was everything at the time.">
+            Look Around
+          </button>
+        </div>
+        <p class="note" id="note2">Every sleep was causing you 3 years, but this time, you wanted to stay just a little longer. Being able to revisit time and all these versions of you wasn't all that bad after all.</p>
+        <button class="sleep" type="button" data-next="3">IT'S TIME</button>
+      </section>
+
+
+
+      <section class="scene" data-index="3">
+        <p class="stage-tag">The Big Day</p>
+        <h1>Masters Decision</h1>
+        <p>Just moments away from opening your masters application decision. You feel as nervous as you felt back then, but even more excited as you know what it holds</p>
+        <p>Click on STATUS UPDATE - hold until it loads to the next page</p>
+        <div class="hold-wrap">
+          <button id="holdBtn" type="button">STATUS UPDATE</button>
+        </div>
+        <p class="note" id="note3">0%</p>
+        <button class="sleep" type="button" data-next="4">OPEN YOUR LETTER</button>
+      </section>
+
+
+      <section class="scene" data-index="4">
+        <p class="stage-tag"></p>
+        <h1>Congratulations, You're in!</h1>
+        <p>Confetti through the screen, you had just gotten into your dream graduate school. For a second, you forget that you were stuck in a loop jumping through time. You were simply twenty seven again and every moment, every version of you, had lead you to this very moment</p>
+        <p class="note" id="note4"> Overwhelmed, you take a breath and let it all sink in</p>
+        <button class="sleep" type="button" data-next="5">Close your eyes</button>
+      </section>
+
+
+      <section class="scene" data-index="5">
+        <p class="stage-tag">Again!?</p>
+        <h1>A familiar place. Again.</h1>
+        <p>Tired, you wake up again and look around to see what's next. This time, you're back in your own bed, everything just as it was. 
+            You could simply get back to your routines, attend that scheduled meeting, grab some breakfast...but what had just happened??</p>
+        <p class="note" id="note5">Was it all a dream? maybe a nightmare? Perhaps, just a walk down the memory lane to remind you of all the versions of yourself and the stories you lived through, creating clarity as you move forward??</p>
+        <button id="restartBtn" type="button">FALL BACK TO SLEEP?</button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
